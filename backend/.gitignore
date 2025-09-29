@@ -1,0 +1,9 @@
+# Ignore compiled classes and target folder
+target/
+
+# Ignore local IDE files
+.idea/
+*.iml
+
+# Ignore application secrets
+src/main/resources/application.properties
